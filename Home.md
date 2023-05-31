@@ -1,6 +1,6 @@
 ¡Bienvenidos a la wiki de MemoriaTFE!
 
-# Los problemas de uso de la plantilla más comunes
+# Los problemas más comunes de uso de la plantilla
 
 1. **Problemas relacionados con "UTF-8"**. **La recomendación es que siempre se editen los ficheros en RStudio (u otro editor) con la codificación UTF-8**. Este problema principalmente le ocurre a los usuarios de Windows, el cual no trae por defecto la codificación UTF-8.
 
